@@ -87,21 +87,12 @@ const WORKS: TimelineProps[] = [
 
 const BUILDS: BuildProps[] = [
   {
-    title: 'BienesMart 📦',
-    description:
-      'From design to doorstep — a customised merchandise storefront powered by React, Firebase and Stripe.',
-    image: BienesmartOgImg,
-    link: 'https://bienes-mart.web.app',
-    keywords: ['React', 'Firebase', 'Stripe'],
-  },
-  {
-    title: 'Printinkz Dashboard',
+    title: 'Printinkz',
     description:
       'Order it, brand it, ship it — a B2B dashboard for print-on-demand fulfilment. Built as a Next.js monorepo on GCP with MongoDB. WIP.',
-    image:
-      'https://storage.googleapis.com/multimedia.printinkz.com/brand/OpenGraphLogo.png',
-    link: 'https://dashboard.printinkz.com',
-    keywords: ['Next.js', 'MongoDB', 'GCP'],
+    image: 'https://www.printinkz.com/opengraph-image',
+    link: 'https://www.printinkz.com',
+    keywords: ['Next.js', 'PostgreSQL', 'GCP'],
   },
   {
     title: 'FE Machine Coding 🚀',
@@ -110,6 +101,14 @@ const BUILDS: BuildProps[] = [
     image: 'https://sridhar-nallasamy.github.io/fe-machine-coding/og-img.png',
     link: 'https://sridhar-nallasamy.github.io/fe-machine-coding/',
     keywords: ['TS', 'Algorithm', 'Interview Prep'],
+  },
+  {
+    title: 'BienesMart 📦',
+    description:
+      'From design to doorstep — a customised merchandise storefront powered by React, Firebase and Stripe.',
+    image: BienesmartOgImg,
+    link: 'https://bienes-mart.web.app',
+    keywords: ['React', 'Firebase', 'Stripe'],
   },
 ];
 
